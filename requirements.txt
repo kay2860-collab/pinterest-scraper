@@ -1,0 +1,6 @@
+streamlit
+playwright
+pandas
+requests
+google-genai
+nest_asyncio
